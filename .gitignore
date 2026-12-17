@@ -1,0 +1,6 @@
+node_modules/
+out/
+whisper.cpp/
+projects/
+public/captions/*.16k.wav
+*.log
