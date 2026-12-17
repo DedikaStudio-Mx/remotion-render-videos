@@ -16,6 +16,7 @@ on:
           - CanceladosPorUnTuit
           - InfidelidadesExplotaronRedes
           - PeleasFamososParte2
+          - FamososPerdieronTodo
       scale:
         description: "Escala (4/3 completo = 1440x2560, 2K nativo)"
         required: true
