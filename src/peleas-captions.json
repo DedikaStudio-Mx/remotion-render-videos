@@ -1,0 +1,1696 @@
+[
+  {
+    "text": "Estas",
+    "startMs": 70,
+    "endMs": 300,
+    "timestampMs": 260,
+    "confidence": 0.873298
+  },
+  {
+    "text": "peleas",
+    "startMs": 300,
+    "endMs": 660,
+    "timestampMs": 660,
+    "confidence": 0.997446
+  },
+  {
+    "text": "de",
+    "startMs": 660,
+    "endMs": 780,
+    "timestampMs": 920,
+    "confidence": 0.9965
+  },
+  {
+    "text": "famosos",
+    "startMs": 780,
+    "endMs": 1200,
+    "timestampMs": 1180,
+    "confidence": 0.981586
+  },
+  {
+    "text": "llegaron",
+    "startMs": 1200,
+    "endMs": 1680,
+    "timestampMs": 1560,
+    "confidence": 0.981824
+  },
+  {
+    "text": "demasiado",
+    "startMs": 1680,
+    "endMs": 2220,
+    "timestampMs": 2260,
+    "confidence": 0.991964
+  },
+  {
+    "text": "lejos",
+    "startMs": 2220,
+    "endMs": 2610,
+    "timestampMs": 2460,
+    "confidence": 0.998367
+  },
+  {
+    "text": "y",
+    "startMs": 2610,
+    "endMs": 2620,
+    "timestampMs": 2760,
+    "confidence": 0.677668
+  },
+  {
+    "text": "la",
+    "startMs": 2620,
+    "endMs": 2710,
+    "timestampMs": 2920,
+    "confidence": 0.992199
+  },
+  {
+    "text": "última",
+    "startMs": 2710,
+    "endMs": 3070,
+    "timestampMs": 3140,
+    "confidence": 0.958212
+  },
+  {
+    "text": "le",
+    "startMs": 3070,
+    "endMs": 3170,
+    "timestampMs": 3340,
+    "confidence": 0.985376
+  },
+  {
+    "text": "costó",
+    "startMs": 3170,
+    "endMs": 3480,
+    "timestampMs": 3540,
+    "confidence": 0.991726
+  },
+  {
+    "text": "DIEZ",
+    "startMs": 3480,
+    "endMs": 3790,
+    "timestampMs": 3860,
+    "confidence": 0.768583
+  },
+  {
+    "text": "años",
+    "startMs": 3790,
+    "endMs": 4050,
+    "timestampMs": 4160,
+    "confidence": 0.996027
+  },
+  {
+    "text": "de",
+    "startMs": 4050,
+    "endMs": 4200,
+    "timestampMs": 4360,
+    "confidence": 0.993854
+  },
+  {
+    "text": "castigo.",
+    "startMs": 4200,
+    "endMs": 4720,
+    "timestampMs": 4560,
+    "confidence": 0.829606
+  },
+  {
+    "text": "Primero,",
+    "startMs": 4720,
+    "endMs": 5280,
+    "timestampMs": 5080,
+    "confidence": 0.948144
+  },
+  {
+    "text": "Cardi",
+    "startMs": 5280,
+    "endMs": 5590,
+    "timestampMs": 5520,
+    "confidence": 0.965898
+  },
+  {
+    "text": "B",
+    "startMs": 5590,
+    "endMs": 5650,
+    "timestampMs": 5760,
+    "confidence": 0.590947
+  },
+  {
+    "text": "contra",
+    "startMs": 5650,
+    "endMs": 6030,
+    "timestampMs": 6100,
+    "confidence": 0.672372
+  },
+  {
+    "text": "Nicki",
+    "startMs": 6030,
+    "endMs": 6350,
+    "timestampMs": 6380,
+    "confidence": 0.751242
+  },
+  {
+    "text": "Minaj.",
+    "startMs": 6350,
+    "endMs": 6880,
+    "timestampMs": 6680,
+    "confidence": 0.997681
+  },
+  {
+    "text": "En",
+    "startMs": 6880,
+    "endMs": 6980,
+    "timestampMs": 6940,
+    "confidence": 0.499626
+  },
+  {
+    "text": "una",
+    "startMs": 6980,
+    "endMs": 7140,
+    "timestampMs": 7160,
+    "confidence": 0.997132
+  },
+  {
+    "text": "fiesta",
+    "startMs": 7140,
+    "endMs": 7460,
+    "timestampMs": 7300,
+    "confidence": 0.995184
+  },
+  {
+    "text": "de",
+    "startMs": 7460,
+    "endMs": 7560,
+    "timestampMs": 7660,
+    "confidence": 0.996318
+  },
+  {
+    "text": "moda",
+    "startMs": 7560,
+    "endMs": 7770,
+    "timestampMs": 7760,
+    "confidence": 0.974576
+  },
+  {
+    "text": "en",
+    "startMs": 7770,
+    "endMs": 7870,
+    "timestampMs": 7920,
+    "confidence": 0.976522
+  },
+  {
+    "text": "Nueva",
+    "startMs": 7870,
+    "endMs": 8200,
+    "timestampMs": 8120,
+    "confidence": 0.977006
+  },
+  {
+    "text": "York,",
+    "startMs": 8200,
+    "endMs": 8470,
+    "timestampMs": 8420,
+    "confidence": 0.990061
+  },
+  {
+    "text": "la",
+    "startMs": 8470,
+    "endMs": 8570,
+    "timestampMs": 8760,
+    "confidence": 0.653679
+  },
+  {
+    "text": "discusión",
+    "startMs": 8570,
+    "endMs": 9000,
+    "timestampMs": 8900,
+    "confidence": 0.871958
+  },
+  {
+    "text": "terminó",
+    "startMs": 9000,
+    "endMs": 9520,
+    "timestampMs": 9420,
+    "confidence": 0.989685
+  },
+  {
+    "text": "con",
+    "startMs": 9520,
+    "endMs": 9750,
+    "timestampMs": 9660,
+    "confidence": 0.998593
+  },
+  {
+    "text": "un",
+    "startMs": 9750,
+    "endMs": 9850,
+    "timestampMs": 9860,
+    "confidence": 0.995699
+  },
+  {
+    "text": "zapato",
+    "startMs": 9850,
+    "endMs": 10220,
+    "timestampMs": 10040,
+    "confidence": 0.9794
+  },
+  {
+    "text": "volando",
+    "startMs": 10220,
+    "endMs": 10670,
+    "timestampMs": 10440,
+    "confidence": 0.994552
+  },
+  {
+    "text": "por",
+    "startMs": 10670,
+    "endMs": 10860,
+    "timestampMs": 10780,
+    "confidence": 0.995232
+  },
+  {
+    "text": "el",
+    "startMs": 10860,
+    "endMs": 10990,
+    "timestampMs": 10940,
+    "confidence": 0.997916
+  },
+  {
+    "text": "aire.",
+    "startMs": 10990,
+    "endMs": 11620,
+    "timestampMs": 11140,
+    "confidence": 0.997946
+  },
+  {
+    "text": "Cardi",
+    "startMs": 11620,
+    "endMs": 11760,
+    "timestampMs": 11680,
+    "confidence": 0.761946
+  },
+  {
+    "text": "salió",
+    "startMs": 11760,
+    "endMs": 12050,
+    "timestampMs": 11980,
+    "confidence": 0.993834
+  },
+  {
+    "text": "con",
+    "startMs": 12050,
+    "endMs": 12200,
+    "timestampMs": 12240,
+    "confidence": 0.998628
+  },
+  {
+    "text": "un",
+    "startMs": 12200,
+    "endMs": 12300,
+    "timestampMs": 12400,
+    "confidence": 0.997375
+  },
+  {
+    "text": "golpe",
+    "startMs": 12300,
+    "endMs": 12540,
+    "timestampMs": 12580,
+    "confidence": 0.99939
+  },
+  {
+    "text": "en",
+    "startMs": 12540,
+    "endMs": 12640,
+    "timestampMs": 12740,
+    "confidence": 0.995778
+  },
+  {
+    "text": "la",
+    "startMs": 12640,
+    "endMs": 12740,
+    "timestampMs": 12880,
+    "confidence": 0.99557
+  },
+  {
+    "text": "ceja.",
+    "startMs": 12740,
+    "endMs": 13120,
+    "timestampMs": 13000,
+    "confidence": 0.995207
+  },
+  {
+    "text": "Nicki",
+    "startMs": 13120,
+    "endMs": 13400,
+    "timestampMs": 13480,
+    "confidence": 0.919857
+  },
+  {
+    "text": "dijo",
+    "startMs": 13400,
+    "endMs": 13650,
+    "timestampMs": 13700,
+    "confidence": 0.998471
+  },
+  {
+    "text": "que",
+    "startMs": 13650,
+    "endMs": 13820,
+    "timestampMs": 13900,
+    "confidence": 0.998673
+  },
+  {
+    "text": "todo",
+    "startMs": 13820,
+    "endMs": 14060,
+    "timestampMs": 14100,
+    "confidence": 0.992445
+  },
+  {
+    "text": "había",
+    "startMs": 14060,
+    "endMs": 14420,
+    "timestampMs": 14360,
+    "confidence": 0.992358
+  },
+  {
+    "text": "sido",
+    "startMs": 14420,
+    "endMs": 14710,
+    "timestampMs": 14620,
+    "confidence": 0.998247
+  },
+  {
+    "text": "humillante",
+    "startMs": 14710,
+    "endMs": 15260,
+    "timestampMs": 14880,
+    "confidence": 0.963949
+  },
+  {
+    "text": "y",
+    "startMs": 15260,
+    "endMs": 15360,
+    "timestampMs": 15380,
+    "confidence": 0.698416
+  },
+  {
+    "text": "la",
+    "startMs": 15360,
+    "endMs": 15440,
+    "timestampMs": 15580,
+    "confidence": 0.998102
+  },
+  {
+    "text": "rivalidad",
+    "startMs": 15440,
+    "endMs": 16020,
+    "timestampMs": 15860,
+    "confidence": 0.99886
+  },
+  {
+    "text": "explotó",
+    "startMs": 16020,
+    "endMs": 16460,
+    "timestampMs": 16400,
+    "confidence": 0.997605
+  },
+  {
+    "text": "en",
+    "startMs": 16460,
+    "endMs": 16580,
+    "timestampMs": 16780,
+    "confidence": 0.997851
+  },
+  {
+    "text": "redes.",
+    "startMs": 16580,
+    "endMs": 17120,
+    "timestampMs": 17040,
+    "confidence": 0.993794
+  },
+  {
+    "text": "Segundo,",
+    "startMs": 17120,
+    "endMs": 17800,
+    "timestampMs": 17480,
+    "confidence": 0.978984
+  },
+  {
+    "text": "Solange",
+    "startMs": 17800,
+    "endMs": 18330,
+    "timestampMs": 18100,
+    "confidence": 0.98025
+  },
+  {
+    "text": "contra",
+    "startMs": 18330,
+    "endMs": 18790,
+    "timestampMs": 18640,
+    "confidence": 0.885194
+  },
+  {
+    "text": "Jay",
+    "startMs": 18790,
+    "endMs": 19080,
+    "timestampMs": 18900,
+    "confidence": 0.662975
+  },
+  {
+    "text": "Z.",
+    "startMs": 19080,
+    "endMs": 19530,
+    "timestampMs": 19140,
+    "confidence": 0.420568
+  },
+  {
+    "text": "Después",
+    "startMs": 19530,
+    "endMs": 19850,
+    "timestampMs": 19580,
+    "confidence": 0.883009
+  },
+  {
+    "text": "de",
+    "startMs": 19850,
+    "endMs": 19930,
+    "timestampMs": 19760,
+    "confidence": 0.992388
+  },
+  {
+    "text": "la",
+    "startMs": 19930,
+    "endMs": 20000,
+    "timestampMs": 19900,
+    "confidence": 0.98283
+  },
+  {
+    "text": "Met",
+    "startMs": 20000,
+    "endMs": 20130,
+    "timestampMs": 20060,
+    "confidence": 0.954178
+  },
+  {
+    "text": "Gala,",
+    "startMs": 20130,
+    "endMs": 20420,
+    "timestampMs": 20240,
+    "confidence": 0.92514
+  },
+  {
+    "text": "un",
+    "startMs": 20420,
+    "endMs": 20600,
+    "timestampMs": 20600,
+    "confidence": 0.98331
+  },
+  {
+    "text": "vídeo",
+    "startMs": 20600,
+    "endMs": 20780,
+    "timestampMs": 20840,
+    "confidence": 0.80152
+  },
+  {
+    "text": "de",
+    "startMs": 20780,
+    "endMs": 20890,
+    "timestampMs": 21000,
+    "confidence": 0.997375
+  },
+  {
+    "text": "seguridad",
+    "startMs": 20890,
+    "endMs": 21390,
+    "timestampMs": 21460,
+    "confidence": 0.987671
+  },
+  {
+    "text": "mostró",
+    "startMs": 21390,
+    "endMs": 21720,
+    "timestampMs": 21780,
+    "confidence": 0.931763
+  },
+  {
+    "text": "a",
+    "startMs": 21720,
+    "endMs": 21790,
+    "timestampMs": 21980,
+    "confidence": 0.999676
+  },
+  {
+    "text": "Solange",
+    "startMs": 21790,
+    "endMs": 22210,
+    "timestampMs": 22160,
+    "confidence": 0.979785
+  },
+  {
+    "text": "golpeándolo",
+    "startMs": 22210,
+    "endMs": 22950,
+    "timestampMs": 22680,
+    "confidence": 0.998338
+  },
+  {
+    "text": "dentro",
+    "startMs": 22950,
+    "endMs": 23320,
+    "timestampMs": 23240,
+    "confidence": 0.995649
+  },
+  {
+    "text": "de",
+    "startMs": 23320,
+    "endMs": 23440,
+    "timestampMs": 23440,
+    "confidence": 0.995892
+  },
+  {
+    "text": "un",
+    "startMs": 23440,
+    "endMs": 23560,
+    "timestampMs": 23600,
+    "confidence": 0.994108
+  },
+  {
+    "text": "ascensor",
+    "startMs": 23560,
+    "endMs": 24050,
+    "timestampMs": 23820,
+    "confidence": 0.984127
+  },
+  {
+    "text": "mientras",
+    "startMs": 24050,
+    "endMs": 24550,
+    "timestampMs": 24420,
+    "confidence": 0.63087
+  },
+  {
+    "text": "Beyoncé",
+    "startMs": 24550,
+    "endMs": 25020,
+    "timestampMs": 24860,
+    "confidence": 0.634239
+  },
+  {
+    "text": "miraba",
+    "startMs": 25020,
+    "endMs": 25350,
+    "timestampMs": 25180,
+    "confidence": 0.939596
+  },
+  {
+    "text": "en",
+    "startMs": 25350,
+    "endMs": 25460,
+    "timestampMs": 25460,
+    "confidence": 0.996797
+  },
+  {
+    "text": "silencio.",
+    "startMs": 25460,
+    "endMs": 26240,
+    "timestampMs": 25700,
+    "confidence": 0.997607
+  },
+  {
+    "text": "El",
+    "startMs": 26310,
+    "endMs": 26350,
+    "timestampMs": 26420,
+    "confidence": 0.989029
+  },
+  {
+    "text": "vídeo",
+    "startMs": 26350,
+    "endMs": 26660,
+    "timestampMs": 26720,
+    "confidence": 0.982894
+  },
+  {
+    "text": "se",
+    "startMs": 26660,
+    "endMs": 26750,
+    "timestampMs": 26980,
+    "confidence": 0.990029
+  },
+  {
+    "text": "filtró,",
+    "startMs": 26750,
+    "endMs": 27250,
+    "timestampMs": 27120,
+    "confidence": 0.864925
+  },
+  {
+    "text": "un",
+    "startMs": 27250,
+    "endMs": 27390,
+    "timestampMs": 27620,
+    "confidence": 0.991382
+  },
+  {
+    "text": "empleado",
+    "startMs": 27390,
+    "endMs": 27820,
+    "timestampMs": 27800,
+    "confidence": 0.99228
+  },
+  {
+    "text": "fue",
+    "startMs": 27820,
+    "endMs": 27990,
+    "timestampMs": 28140,
+    "confidence": 0.992854
+  },
+  {
+    "text": "despedido",
+    "startMs": 27990,
+    "endMs": 28500,
+    "timestampMs": 28340,
+    "confidence": 0.998649
+  },
+  {
+    "text": "y",
+    "startMs": 28500,
+    "endMs": 28550,
+    "timestampMs": 28800,
+    "confidence": 0.887368
+  },
+  {
+    "text": "la",
+    "startMs": 28550,
+    "endMs": 28660,
+    "timestampMs": 28940,
+    "confidence": 0.996257
+  },
+  {
+    "text": "familia",
+    "startMs": 28660,
+    "endMs": 29060,
+    "timestampMs": 29260,
+    "confidence": 0.999165
+  },
+  {
+    "text": "tuvo",
+    "startMs": 29060,
+    "endMs": 29290,
+    "timestampMs": 29520,
+    "confidence": 0.995266
+  },
+  {
+    "text": "que",
+    "startMs": 29290,
+    "endMs": 29460,
+    "timestampMs": 29700,
+    "confidence": 0.998643
+  },
+  {
+    "text": "pedir",
+    "startMs": 29460,
+    "endMs": 29750,
+    "timestampMs": 29980,
+    "confidence": 0.999256
+  },
+  {
+    "text": "perdón",
+    "startMs": 29750,
+    "endMs": 30150,
+    "timestampMs": 30240,
+    "confidence": 0.995446
+  },
+  {
+    "text": "públicamente.",
+    "startMs": 30150,
+    "endMs": 31040,
+    "timestampMs": 30780,
+    "confidence": 0.83205
+  },
+  {
+    "text": "Tercero,",
+    "startMs": 31040,
+    "endMs": 31580,
+    "timestampMs": 31560,
+    "confidence": 0.94482
+  },
+  {
+    "text": "Orlando",
+    "startMs": 31580,
+    "endMs": 32000,
+    "timestampMs": 32380,
+    "confidence": 0.995875
+  },
+  {
+    "text": "Bloom",
+    "startMs": 32000,
+    "endMs": 32350,
+    "timestampMs": 32640,
+    "confidence": 0.943021
+  },
+  {
+    "text": "contra",
+    "startMs": 32350,
+    "endMs": 32680,
+    "timestampMs": 33020,
+    "confidence": 0.94246
+  },
+  {
+    "text": "Justin",
+    "startMs": 32680,
+    "endMs": 33050,
+    "timestampMs": 33420,
+    "confidence": 0.989212
+  },
+  {
+    "text": "Bieber.",
+    "startMs": 33050,
+    "endMs": 33660,
+    "timestampMs": 33680,
+    "confidence": 0.992907
+  },
+  {
+    "text": "En",
+    "startMs": 33660,
+    "endMs": 33760,
+    "timestampMs": 34060,
+    "confidence": 0.936238
+  },
+  {
+    "text": "un",
+    "startMs": 33760,
+    "endMs": 33880,
+    "timestampMs": 34260,
+    "confidence": 0.988934
+  },
+  {
+    "text": "restaurante",
+    "startMs": 33880,
+    "endMs": 34570,
+    "timestampMs": 34600,
+    "confidence": 0.981375
+  },
+  {
+    "text": "de",
+    "startMs": 34570,
+    "endMs": 34690,
+    "timestampMs": 34900,
+    "confidence": 0.987065
+  },
+  {
+    "text": "Ibiza,",
+    "startMs": 34690,
+    "endMs": 35160,
+    "timestampMs": 35080,
+    "confidence": 0.985256
+  },
+  {
+    "text": "Bloom",
+    "startMs": 35160,
+    "endMs": 35490,
+    "timestampMs": 35640,
+    "confidence": 0.516135
+  },
+  {
+    "text": "intentó",
+    "startMs": 35490,
+    "endMs": 35960,
+    "timestampMs": 35980,
+    "confidence": 0.989413
+  },
+  {
+    "text": "darle",
+    "startMs": 35960,
+    "endMs": 36280,
+    "timestampMs": 36300,
+    "confidence": 0.684558
+  },
+  {
+    "text": "un",
+    "startMs": 36280,
+    "endMs": 36380,
+    "timestampMs": 36540,
+    "confidence": 0.997116
+  },
+  {
+    "text": "puñetazo",
+    "startMs": 36380,
+    "endMs": 36830,
+    "timestampMs": 36640,
+    "confidence": 0.983162
+  },
+  {
+    "text": "delante",
+    "startMs": 36830,
+    "endMs": 37180,
+    "timestampMs": 37240,
+    "confidence": 0.992248
+  },
+  {
+    "text": "de",
+    "startMs": 37180,
+    "endMs": 37280,
+    "timestampMs": 37620,
+    "confidence": 0.992328
+  },
+  {
+    "text": "todo",
+    "startMs": 37280,
+    "endMs": 37480,
+    "timestampMs": 37780,
+    "confidence": 0.98961
+  },
+  {
+    "text": "el",
+    "startMs": 37480,
+    "endMs": 37590,
+    "timestampMs": 37940,
+    "confidence": 0.998186
+  },
+  {
+    "text": "mundo.",
+    "startMs": 37590,
+    "endMs": 38030,
+    "timestampMs": 38120,
+    "confidence": 0.999592
+  },
+  {
+    "text": "Los",
+    "startMs": 38030,
+    "endMs": 38240,
+    "timestampMs": 38520,
+    "confidence": 0.859378
+  },
+  {
+    "text": "separaron,",
+    "startMs": 38240,
+    "endMs": 38900,
+    "timestampMs": 38820,
+    "confidence": 0.992155
+  },
+  {
+    "text": "pero",
+    "startMs": 38900,
+    "endMs": 39080,
+    "timestampMs": 39240,
+    "confidence": 0.976833
+  },
+  {
+    "text": "Bieber",
+    "startMs": 39080,
+    "endMs": 39390,
+    "timestampMs": 39520,
+    "confidence": 0.988576
+  },
+  {
+    "text": "siguió",
+    "startMs": 39390,
+    "endMs": 39760,
+    "timestampMs": 39800,
+    "confidence": 0.924314
+  },
+  {
+    "text": "provocando",
+    "startMs": 39760,
+    "endMs": 40360,
+    "timestampMs": 40280,
+    "confidence": 0.969202
+  },
+  {
+    "text": "en",
+    "startMs": 40360,
+    "endMs": 40430,
+    "timestampMs": 40620,
+    "confidence": 0.876155
+  },
+  {
+    "text": "Instagram.",
+    "startMs": 40430,
+    "endMs": 40920,
+    "timestampMs": 41040,
+    "confidence": 0.867562
+  },
+  {
+    "text": "La",
+    "startMs": 40920,
+    "endMs": 41050,
+    "timestampMs": 41600,
+    "confidence": 0.985206
+  },
+  {
+    "text": "pelea",
+    "startMs": 41050,
+    "endMs": 41370,
+    "timestampMs": 41840,
+    "confidence": 0.997269
+  },
+  {
+    "text": "duró",
+    "startMs": 41370,
+    "endMs": 41690,
+    "timestampMs": 42100,
+    "confidence": 0.99478
+  },
+  {
+    "text": "segundos,",
+    "startMs": 41690,
+    "endMs": 42340,
+    "timestampMs": 42620,
+    "confidence": 0.974814
+  },
+  {
+    "text": "el",
+    "startMs": 42340,
+    "endMs": 42470,
+    "timestampMs": 43000,
+    "confidence": 0.979163
+  },
+  {
+    "text": "escándalo,",
+    "startMs": 42470,
+    "endMs": 43240,
+    "timestampMs": 43080,
+    "confidence": 0.997858
+  },
+  {
+    "text": "años.",
+    "startMs": 43240,
+    "endMs": 43800,
+    "timestampMs": 43940,
+    "confidence": 0.994848
+  },
+  {
+    "text": "Cuarto,",
+    "startMs": 43800,
+    "endMs": 44400,
+    "timestampMs": 44360,
+    "confidence": 0.582297
+  },
+  {
+    "text": "Kanye",
+    "startMs": 44400,
+    "endMs": 44770,
+    "timestampMs": 44980,
+    "confidence": 0.996599
+  },
+  {
+    "text": "West",
+    "startMs": 44770,
+    "endMs": 45020,
+    "timestampMs": 45300,
+    "confidence": 0.997145
+  },
+  {
+    "text": "contra",
+    "startMs": 45020,
+    "endMs": 45450,
+    "timestampMs": 45640,
+    "confidence": 0.962889
+  },
+  {
+    "text": "Taylor",
+    "startMs": 45450,
+    "endMs": 45920,
+    "timestampMs": 46020,
+    "confidence": 0.996219
+  },
+  {
+    "text": "Swift.",
+    "startMs": 45920,
+    "endMs": 46200,
+    "timestampMs": 46280,
+    "confidence": 0.927737
+  },
+  {
+    "text": "Ella",
+    "startMs": 46200,
+    "endMs": 46560,
+    "timestampMs": 46640,
+    "confidence": 0.582463
+  },
+  {
+    "text": "tenía",
+    "startMs": 46560,
+    "endMs": 46980,
+    "timestampMs": 46960,
+    "confidence": 0.987675
+  },
+  {
+    "text": "19",
+    "startMs": 46980,
+    "endMs": 47310,
+    "timestampMs": 47560,
+    "confidence": 0.978685
+  },
+  {
+    "text": "años",
+    "startMs": 47310,
+    "endMs": 47550,
+    "timestampMs": 47880,
+    "confidence": 0.992752
+  },
+  {
+    "text": "y",
+    "startMs": 47550,
+    "endMs": 47600,
+    "timestampMs": 48140,
+    "confidence": 0.908242
+  },
+  {
+    "text": "estaba",
+    "startMs": 47600,
+    "endMs": 47950,
+    "timestampMs": 48400,
+    "confidence": 0.992322
+  },
+  {
+    "text": "agradeciendo",
+    "startMs": 47950,
+    "endMs": 48650,
+    "timestampMs": 48780,
+    "confidence": 0.998656
+  },
+  {
+    "text": "un",
+    "startMs": 48650,
+    "endMs": 48760,
+    "timestampMs": 49120,
+    "confidence": 0.995908
+  },
+  {
+    "text": "premio",
+    "startMs": 48760,
+    "endMs": 49180,
+    "timestampMs": 49280,
+    "confidence": 0.99697
+  },
+  {
+    "text": "cuando",
+    "startMs": 49180,
+    "endMs": 49530,
+    "timestampMs": 49620,
+    "confidence": 0.987291
+  },
+  {
+    "text": "Kanye",
+    "startMs": 49530,
+    "endMs": 49860,
+    "timestampMs": 49980,
+    "confidence": 0.951488
+  },
+  {
+    "text": "le",
+    "startMs": 49860,
+    "endMs": 49940,
+    "timestampMs": 50220,
+    "confidence": 0.977444
+  },
+  {
+    "text": "quitó",
+    "startMs": 49940,
+    "endMs": 50320,
+    "timestampMs": 50360,
+    "confidence": 0.976062
+  },
+  {
+    "text": "el",
+    "startMs": 50320,
+    "endMs": 50440,
+    "timestampMs": 50580,
+    "confidence": 0.96879
+  },
+  {
+    "text": "micrófono",
+    "startMs": 50440,
+    "endMs": 51010,
+    "timestampMs": 50860,
+    "confidence": 0.884897
+  },
+  {
+    "text": "para",
+    "startMs": 51010,
+    "endMs": 51200,
+    "timestampMs": 51320,
+    "confidence": 0.713767
+  },
+  {
+    "text": "decir",
+    "startMs": 51200,
+    "endMs": 51480,
+    "timestampMs": 51460,
+    "confidence": 0.898728
+  },
+  {
+    "text": "que",
+    "startMs": 51550,
+    "endMs": 51730,
+    "timestampMs": 51740,
+    "confidence": 0.998068
+  },
+  {
+    "text": "Beyoncé",
+    "startMs": 51730,
+    "endMs": 52080,
+    "timestampMs": 52140,
+    "confidence": 0.901744
+  },
+  {
+    "text": "merecía",
+    "startMs": 52080,
+    "endMs": 52560,
+    "timestampMs": 52540,
+    "confidence": 0.953592
+  },
+  {
+    "text": "ganar.",
+    "startMs": 52560,
+    "endMs": 53040,
+    "timestampMs": 52940,
+    "confidence": 0.993646
+  },
+  {
+    "text": "Pidió",
+    "startMs": 53040,
+    "endMs": 53440,
+    "timestampMs": 53560,
+    "confidence": 0.814903
+  },
+  {
+    "text": "perdón,",
+    "startMs": 53440,
+    "endMs": 53940,
+    "timestampMs": 53960,
+    "confidence": 0.9972
+  },
+  {
+    "text": "luego",
+    "startMs": 53940,
+    "endMs": 54240,
+    "timestampMs": 54480,
+    "confidence": 0.998963
+  },
+  {
+    "text": "se",
+    "startMs": 54240,
+    "endMs": 54360,
+    "timestampMs": 54720,
+    "confidence": 0.99368
+  },
+  {
+    "text": "retractó",
+    "startMs": 54360,
+    "endMs": 54960,
+    "timestampMs": 55020,
+    "confidence": 0.993401
+  },
+  {
+    "text": "y",
+    "startMs": 54960,
+    "endMs": 54960,
+    "timestampMs": 55320,
+    "confidence": 0.779642
+  },
+  {
+    "text": "esa",
+    "startMs": 54960,
+    "endMs": 55140,
+    "timestampMs": 55540,
+    "confidence": 0.995349
+  },
+  {
+    "text": "interrupción",
+    "startMs": 55140,
+    "endMs": 55930,
+    "timestampMs": 55800,
+    "confidence": 0.991599
+  },
+  {
+    "text": "se",
+    "startMs": 55930,
+    "endMs": 56100,
+    "timestampMs": 56300,
+    "confidence": 0.989427
+  },
+  {
+    "text": "convirtió",
+    "startMs": 56100,
+    "endMs": 56510,
+    "timestampMs": 56540,
+    "confidence": 0.924715
+  },
+  {
+    "text": "en",
+    "startMs": 56510,
+    "endMs": 56640,
+    "timestampMs": 56760,
+    "confidence": 0.570974
+  },
+  {
+    "text": "una",
+    "startMs": 56640,
+    "endMs": 56790,
+    "timestampMs": 56980,
+    "confidence": 0.994139
+  },
+  {
+    "text": "guerra",
+    "startMs": 56790,
+    "endMs": 57100,
+    "timestampMs": 57200,
+    "confidence": 0.998464
+  },
+  {
+    "text": "que",
+    "startMs": 57100,
+    "endMs": 57250,
+    "timestampMs": 57380,
+    "confidence": 0.997881
+  },
+  {
+    "text": "duró",
+    "startMs": 57250,
+    "endMs": 57500,
+    "timestampMs": 57500,
+    "confidence": 0.990376
+  },
+  {
+    "text": "más",
+    "startMs": 57500,
+    "endMs": 57700,
+    "timestampMs": 57860,
+    "confidence": 0.987803
+  },
+  {
+    "text": "de",
+    "startMs": 57700,
+    "endMs": 57800,
+    "timestampMs": 58060,
+    "confidence": 0.998925
+  },
+  {
+    "text": "una",
+    "startMs": 57800,
+    "endMs": 57950,
+    "timestampMs": 58200,
+    "confidence": 0.985394
+  },
+  {
+    "text": "década.",
+    "startMs": 57950,
+    "endMs": 58580,
+    "timestampMs": 58440,
+    "confidence": 0.998504
+  },
+  {
+    "text": "Y",
+    "startMs": 58580,
+    "endMs": 58600,
+    "timestampMs": 58820,
+    "confidence": 0.8873
+  },
+  {
+    "text": "la",
+    "startMs": 58600,
+    "endMs": 58700,
+    "timestampMs": 59020,
+    "confidence": 0.966007
+  },
+  {
+    "text": "peor,",
+    "startMs": 58700,
+    "endMs": 59060,
+    "timestampMs": 59120,
+    "confidence": 0.996101
+  },
+  {
+    "text": "Will",
+    "startMs": 59060,
+    "endMs": 59300,
+    "timestampMs": 59620,
+    "confidence": 0.974944
+  },
+  {
+    "text": "Smith",
+    "startMs": 59300,
+    "endMs": 59610,
+    "timestampMs": 59960,
+    "confidence": 0.994251
+  },
+  {
+    "text": "contra",
+    "startMs": 59610,
+    "endMs": 59960,
+    "timestampMs": 60300,
+    "confidence": 0.95904
+  },
+  {
+    "text": "Chris",
+    "startMs": 59960,
+    "endMs": 60270,
+    "timestampMs": 60600,
+    "confidence": 0.899992
+  },
+  {
+    "text": "Rock.",
+    "startMs": 60270,
+    "endMs": 60720,
+    "timestampMs": 60840,
+    "confidence": 0.976003
+  },
+  {
+    "text": "En",
+    "startMs": 60720,
+    "endMs": 60840,
+    "timestampMs": 61240,
+    "confidence": 0.997699
+  },
+  {
+    "text": "plena",
+    "startMs": 60840,
+    "endMs": 61150,
+    "timestampMs": 61340,
+    "confidence": 0.991889
+  },
+  {
+    "text": "gala",
+    "startMs": 61150,
+    "endMs": 61470,
+    "timestampMs": 61640,
+    "confidence": 0.903911
+  },
+  {
+    "text": "de",
+    "startMs": 61470,
+    "endMs": 61510,
+    "timestampMs": 61860,
+    "confidence": 0.994071
+  },
+  {
+    "text": "los",
+    "startMs": 61510,
+    "endMs": 61710,
+    "timestampMs": 62040,
+    "confidence": 0.975256
+  },
+  {
+    "text": "Oscar,",
+    "startMs": 61710,
+    "endMs": 62140,
+    "timestampMs": 62260,
+    "confidence": 0.788298
+  },
+  {
+    "text": "Chris",
+    "startMs": 62140,
+    "endMs": 62450,
+    "timestampMs": 62620,
+    "confidence": 0.992405
+  },
+  {
+    "text": "hizo",
+    "startMs": 62450,
+    "endMs": 62700,
+    "timestampMs": 62820,
+    "confidence": 0.997449
+  },
+  {
+    "text": "una",
+    "startMs": 62700,
+    "endMs": 62890,
+    "timestampMs": 63080,
+    "confidence": 0.99582
+  },
+  {
+    "text": "broma",
+    "startMs": 62890,
+    "endMs": 63200,
+    "timestampMs": 63220,
+    "confidence": 0.993875
+  },
+  {
+    "text": "sobre",
+    "startMs": 63200,
+    "endMs": 63600,
+    "timestampMs": 63640,
+    "confidence": 0.993502
+  },
+  {
+    "text": "Jada.",
+    "startMs": 63600,
+    "endMs": 63840,
+    "timestampMs": 63820,
+    "confidence": 0.1926
+  },
+  {
+    "text": "Will",
+    "startMs": 63840,
+    "endMs": 64090,
+    "timestampMs": 64220,
+    "confidence": 0.822471
+  },
+  {
+    "text": "subió",
+    "startMs": 64090,
+    "endMs": 64480,
+    "timestampMs": 64480,
+    "confidence": 0.988129
+  },
+  {
+    "text": "al",
+    "startMs": 64480,
+    "endMs": 64600,
+    "timestampMs": 64740,
+    "confidence": 0.921788
+  },
+  {
+    "text": "escenario",
+    "startMs": 64600,
+    "endMs": 65160,
+    "timestampMs": 64980,
+    "confidence": 0.730644
+  },
+  {
+    "text": "y",
+    "startMs": 65160,
+    "endMs": 65170,
+    "timestampMs": 65300,
+    "confidence": 0.745609
+  },
+  {
+    "text": "le",
+    "startMs": 65170,
+    "endMs": 65320,
+    "timestampMs": 65440,
+    "confidence": 0.792767
+  },
+  {
+    "text": "dio",
+    "startMs": 65320,
+    "endMs": 65530,
+    "timestampMs": 65540,
+    "confidence": 0.900479
+  },
+  {
+    "text": "una",
+    "startMs": 65530,
+    "endMs": 65680,
+    "timestampMs": 65780,
+    "confidence": 0.731484
+  },
+  {
+    "text": "bofetada",
+    "startMs": 65680,
+    "endMs": 66160,
+    "timestampMs": 65940,
+    "confidence": 0.960417
+  },
+  {
+    "text": "en",
+    "startMs": 66160,
+    "endMs": 66280,
+    "timestampMs": 66520,
+    "confidence": 0.995421
+  },
+  {
+    "text": "directo.",
+    "startMs": 66280,
+    "endMs": 66890,
+    "timestampMs": 66700,
+    "confidence": 0.996552
+  },
+  {
+    "text": "Minutos",
+    "startMs": 66890,
+    "endMs": 67320,
+    "timestampMs": 67520,
+    "confidence": 0.925047
+  },
+  {
+    "text": "después",
+    "startMs": 67320,
+    "endMs": 67820,
+    "timestampMs": 68100,
+    "confidence": 0.997885
+  },
+  {
+    "text": "ganó",
+    "startMs": 67820,
+    "endMs": 68120,
+    "timestampMs": 68320,
+    "confidence": 0.750909
+  },
+  {
+    "text": "el",
+    "startMs": 68120,
+    "endMs": 68300,
+    "timestampMs": 68580,
+    "confidence": 0.992536
+  },
+  {
+    "text": "Oscar,",
+    "startMs": 68300,
+    "endMs": 68760,
+    "timestampMs": 68820,
+    "confidence": 0.994514
+  },
+  {
+    "text": "pero",
+    "startMs": 68760,
+    "endMs": 69030,
+    "timestampMs": 69140,
+    "confidence": 0.852645
+  },
+  {
+    "text": "la",
+    "startMs": 69030,
+    "endMs": 69160,
+    "timestampMs": 69400,
+    "confidence": 0.979397
+  },
+  {
+    "text": "academia",
+    "startMs": 69160,
+    "endMs": 69690,
+    "timestampMs": 69720,
+    "confidence": 0.4362
+  },
+  {
+    "text": "lo",
+    "startMs": 69690,
+    "endMs": 69840,
+    "timestampMs": 69980,
+    "confidence": 0.983689
+  },
+  {
+    "text": "vetó",
+    "startMs": 69840,
+    "endMs": 70130,
+    "timestampMs": 70100,
+    "confidence": 0.781859
+  },
+  {
+    "text": "de",
+    "startMs": 70130,
+    "endMs": 70200,
+    "timestampMs": 70340,
+    "confidence": 0.975673
+  },
+  {
+    "text": "sus",
+    "startMs": 70200,
+    "endMs": 70480,
+    "timestampMs": 70480,
+    "confidence": 0.964992
+  },
+  {
+    "text": "eventos",
+    "startMs": 70480,
+    "endMs": 70760,
+    "timestampMs": 70780,
+    "confidence": 0.699648
+  },
+  {
+    "text": "durante",
+    "startMs": 70760,
+    "endMs": 71180,
+    "timestampMs": 71300,
+    "confidence": 0.982422
+  },
+  {
+    "text": "DIEZ",
+    "startMs": 71180,
+    "endMs": 71430,
+    "timestampMs": 71620,
+    "confidence": 0.676878
+  },
+  {
+    "text": "años.",
+    "startMs": 71430,
+    "endMs": 71840,
+    "timestampMs": 71960,
+    "confidence": 0.99891
+  },
+  {
+    "text": "Ahora",
+    "startMs": 71840,
+    "endMs": 72100,
+    "timestampMs": 72340,
+    "confidence": 0.923759
+  },
+  {
+    "text": "dime",
+    "startMs": 72100,
+    "endMs": 72300,
+    "timestampMs": 72540,
+    "confidence": 0.980574
+  },
+  {
+    "text": "tú,",
+    "startMs": 72300,
+    "endMs": 72550,
+    "timestampMs": 72800,
+    "confidence": 0.878098
+  },
+  {
+    "text": "¿cuál",
+    "startMs": 72550,
+    "endMs": 72900,
+    "timestampMs": 72840,
+    "confidence": 0.715632
+  },
+  {
+    "text": "fue",
+    "startMs": 72900,
+    "endMs": 73050,
+    "timestampMs": 73180,
+    "confidence": 0.995262
+  },
+  {
+    "text": "la",
+    "startMs": 73050,
+    "endMs": 73170,
+    "timestampMs": 73300,
+    "confidence": 0.997368
+  },
+  {
+    "text": "pelea",
+    "startMs": 73170,
+    "endMs": 73400,
+    "timestampMs": 73540,
+    "confidence": 0.997778
+  },
+  {
+    "text": "más",
+    "startMs": 73400,
+    "endMs": 73600,
+    "timestampMs": 73900,
+    "confidence": 0.993557
+  },
+  {
+    "text": "imperdonable?",
+    "startMs": 73600,
+    "endMs": 74480,
+    "timestampMs": 74180,
+    "confidence": 0.978052
+  }
+]
