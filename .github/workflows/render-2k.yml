@@ -1,0 +1,53 @@
+name: Render video 2K
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Composición a renderizar"
+        required: true
+        type: choice
+        default: PeleasFamosos
+        options:
+          - PeleasFamosos
+          - Quitamaridos3000
+          - ErroresCasiCuestanCarrera
+          - ActoresRidiculoPublico
+          - CanceladosPorUnTuit
+          - InfidelidadesExplotaronRedes
+          - PeleasFamososParte2
+      scale:
+        description: "Escala (4/3 completo = 1440x2560, 2K nativo)"
+        required: true
+        type: choice
+        default: "1.3333333333333333"
+        options:
+          - "1.3333333333333333"
+          - "1"
+
+jobs:
+  render:
+    name: Render ${{ inputs.composition }} en 2K
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependencias
+        run: npm install
+      - name: Descargar Chrome de Remotion
+        run: npx remotion browser ensure
+      - name: Renderizar en 2K nativo (1440x2560)
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts "${{ inputs.composition }}" "out/${{ inputs.composition }}-2k.mp4" \
+            --scale=${{ inputs.scale }} --codec=h264 --crf=18 --concurrency=4 --log=info
+      - name: Subir vídeo como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.composition }}-2k
+          path: out/${{ inputs.composition }}-2k.mp4
+          retention-days: 7
