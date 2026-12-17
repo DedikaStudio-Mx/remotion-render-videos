@@ -32,6 +32,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - name: Descomprimir assets
+        run: |
+          for z in assets-*.zip; do [ -f "$z" ] && unzip -o "$z"; done
+          ls public
       - uses: actions/setup-node@v4
         with:
           node-version: 22
