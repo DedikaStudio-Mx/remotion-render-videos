@@ -1,0 +1,44 @@
+{
+  "name": "remotion-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TikTokStyle out/tiktok-style.mp4",
+    "still": "remotion still src/index.ts TikTokStyle out/preview.png --frame=45",
+    "compositions": "remotion compositions src/index.ts",
+    "transcribe": "node scripts/transcribe.mjs"
+  },
+  "dependencies": {
+    "@remotion/animated-emoji": "4.0.550",
+    "@remotion/animation-utils": "4.0.550",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/gif": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/install-whisper-cpp": "4.0.550",
+    "@remotion/layout-utils": "4.0.550",
+    "@remotion/light-leaks": "4.0.550",
+    "@remotion/lottie": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/media-utils": "4.0.550",
+    "@remotion/motion-blur": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "@remotion/sfx": "4.0.550",
+    "@remotion/shapes": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "lottie-web": "5.13.0",
+    "lucide-react": "1.93.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
