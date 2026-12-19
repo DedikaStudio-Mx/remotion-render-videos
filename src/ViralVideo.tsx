@@ -125,9 +125,9 @@ const BlockOverlay: React.FC<{block: Block}> = ({block}) => {
       <Img
         src={staticFile(`assets/emoji3d/${block.emoji}.png`)}
         style={{
-          position: "absolute", right: 26, top: 300, width: 168, height: 168,
+          position: "absolute", left: 26, top: 300, width: 168, height: 168,
           opacity: emojiIn,
-          transform: `translate(${(1 - emojiIn) * 150}px, ${bob}px) scale(${0.92 + emojiIn * 0.08}) rotate(${-4 + emojiIn * 4}deg)`,
+          transform: `translate(${-(1 - emojiIn) * 150}px, ${bob}px) scale(${0.92 + emojiIn * 0.08}) rotate(${-4 + emojiIn * 4}deg)`,
           filter: "drop-shadow(8px 10px 0 rgba(0,0,0,0.55))",
         }}
       />
@@ -168,6 +168,12 @@ export const ViralVideo: React.FC<{config: ViralConfig}> = ({config}) => {
       {config.blocks.map((block) => (
         <Sequence key={block.id} from={sec(block.start)} durationInFrames={Math.max(1, sec(block.end - block.start))}>
           <BlockOverlay block={block} />
+        </Sequence>
+      ))}
+
+      {[0.08, 0.48, 0.86].map((f, i) => (
+        <Sequence key={`logo-${i}`} from={sec(config.durationSec * f)} durationInFrames={sec(2.64)}>
+          <Img src={staticFile("assets/tukutun-logo.gif")} style={{position: "absolute", right: 22, top: 210, width: 200, filter: "drop-shadow(6px 8px 0 rgba(0,0,0,0.5))"}} />
         </Sequence>
       ))}
       <WordCaption captions={config.captions} keywords={config.keywords} />
