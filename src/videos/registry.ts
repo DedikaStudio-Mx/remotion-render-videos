@@ -5,20 +5,24 @@ import CanceladosPorUnTuitConfig from "./cancelados-por-un-tuit.json";
 import CasaFamososExplotoConfig from "./casa-famosos-exploto.json";
 import CorridosTumbadosPolemicaConfig from "./corridos-tumbados-polemica.json";
 import ErroresCasiCuestanCarreraConfig from "./errores-casi-cuestan-carrera.json";
+import FamososContraSusFansConfig from "./famosos-contra-sus-fans.json";
 import InfidelidadesExplotaronRedesConfig from "./infidelidades-explotaron-redes.json";
 import InfluencersExplotaronRedesConfig from "./influencers-explotaron-redes.json";
 import PeleasFamososParte2Config from "./peleas-famosos-parte-2.json";
 import Quitamaridos3000Config from "./quitamaridos-3000.json";
 import ReguetonerosEnGuerraConfig from "./reguetoneros-en-guerra.json";
+import RomancesQueExplotaronConfig from "./romances-que-explotaron.json";
 export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "ActoresRidiculoPublico", config: ActoresRidiculoPublicoConfig as unknown as ViralConfig},
   {id: "CanceladosPorUnTuit", config: CanceladosPorUnTuitConfig as unknown as ViralConfig},
   {id: "CasaFamososExploto", config: CasaFamososExplotoConfig as unknown as ViralConfig},
   {id: "CorridosTumbadosPolemica", config: CorridosTumbadosPolemicaConfig as unknown as ViralConfig},
   {id: "ErroresCasiCuestanCarrera", config: ErroresCasiCuestanCarreraConfig as unknown as ViralConfig},
+  {id: "FamososContraSusFans", config: FamososContraSusFansConfig as unknown as ViralConfig},
   {id: "InfidelidadesExplotaronRedes", config: InfidelidadesExplotaronRedesConfig as unknown as ViralConfig},
   {id: "InfluencersExplotaronRedes", config: InfluencersExplotaronRedesConfig as unknown as ViralConfig},
   {id: "PeleasFamososParte2", config: PeleasFamososParte2Config as unknown as ViralConfig},
   {id: "Quitamaridos3000", config: Quitamaridos3000Config as unknown as ViralConfig},
   {id: "ReguetonerosEnGuerra", config: ReguetonerosEnGuerraConfig as unknown as ViralConfig},
+  {id: "RomancesQueExplotaron", config: RomancesQueExplotaronConfig as unknown as ViralConfig},
 ];
