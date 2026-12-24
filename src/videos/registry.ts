@@ -6,6 +6,8 @@ import CasaFamososExplotoConfig from "./casa-famosos-exploto.json";
 import CorridosTumbadosPolemicaConfig from "./corridos-tumbados-polemica.json";
 import ErroresCasiCuestanCarreraConfig from "./errores-casi-cuestan-carrera.json";
 import FamososContraSusFansConfig from "./famosos-contra-sus-fans.json";
+import FamososTerminaronDetenidosConfig from "./famosos-terminaron-detenidos.json";
+import FutbolistasExplotaronFueraCanchaConfig from "./futbolistas-explotaron-fuera-cancha.json";
 import InfidelidadesExplotaronRedesConfig from "./infidelidades-explotaron-redes.json";
 import InfluencersExplotaronRedesConfig from "./influencers-explotaron-redes.json";
 import PeleasFamososParte2Config from "./peleas-famosos-parte-2.json";
@@ -19,6 +21,8 @@ export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "CorridosTumbadosPolemica", config: CorridosTumbadosPolemicaConfig as unknown as ViralConfig},
   {id: "ErroresCasiCuestanCarrera", config: ErroresCasiCuestanCarreraConfig as unknown as ViralConfig},
   {id: "FamososContraSusFans", config: FamososContraSusFansConfig as unknown as ViralConfig},
+  {id: "FamososTerminaronDetenidos", config: FamososTerminaronDetenidosConfig as unknown as ViralConfig},
+  {id: "FutbolistasExplotaronFueraCancha", config: FutbolistasExplotaronFueraCanchaConfig as unknown as ViralConfig},
   {id: "InfidelidadesExplotaronRedes", config: InfidelidadesExplotaronRedesConfig as unknown as ViralConfig},
   {id: "InfluencersExplotaronRedes", config: InfluencersExplotaronRedesConfig as unknown as ViralConfig},
   {id: "PeleasFamososParte2", config: PeleasFamososParte2Config as unknown as ViralConfig},
