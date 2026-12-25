@@ -25,6 +25,8 @@ on:
           - RomancesQueExplotaron
           - FutbolistasExplotaronFueraCancha
           - FamososTerminaronDetenidos
+          - NavidadesQueExplotaron
+          - ConciertosTerminaronEnCaos
       scale:
         description: "Escala (4/3 completo = 1440x2560, 2K nativo)"
         required: true
