@@ -9,6 +9,7 @@ import CorridosTumbadosPolemicaConfig from "./corridos-tumbados-polemica.json";
 import DivorciosQueExplotaronConfig from "./divorcios-que-explotaron.json";
 import ErroresCasiCuestanCarreraConfig from "./errores-casi-cuestan-carrera.json";
 import FamososContraSusFansConfig from "./famosos-contra-sus-fans.json";
+import FamososExplotaronPaparazziConfig from "./famosos-explotaron-paparazzi.json";
 import FamososTerminaronDetenidosConfig from "./famosos-terminaron-detenidos.json";
 import FutbolistasExplotaronFueraCanchaConfig from "./futbolistas-explotaron-fuera-cancha.json";
 import InfidelidadesExplotaronRedesConfig from "./infidelidades-explotaron-redes.json";
@@ -19,6 +20,7 @@ import PlagioOCoincidenciaConfig from "./plagio-o-coincidencia.json";
 import Quitamaridos3000Config from "./quitamaridos-3000.json";
 import ReguetonerosEnGuerraConfig from "./reguetoneros-en-guerra.json";
 import RomancesQueExplotaronConfig from "./romances-que-explotaron.json";
+import StreamersLiaronGrandeConfig from "./streamers-liaron-grande.json";
 import VestidosRompieronInternetConfig from "./vestidos-rompieron-internet.json";
 export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "ActoresRidiculoPublico", config: ActoresRidiculoPublicoConfig as unknown as ViralConfig},
@@ -30,6 +32,7 @@ export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "DivorciosQueExplotaron", config: DivorciosQueExplotaronConfig as unknown as ViralConfig},
   {id: "ErroresCasiCuestanCarrera", config: ErroresCasiCuestanCarreraConfig as unknown as ViralConfig},
   {id: "FamososContraSusFans", config: FamososContraSusFansConfig as unknown as ViralConfig},
+  {id: "FamososExplotaronPaparazzi", config: FamososExplotaronPaparazziConfig as unknown as ViralConfig},
   {id: "FamososTerminaronDetenidos", config: FamososTerminaronDetenidosConfig as unknown as ViralConfig},
   {id: "FutbolistasExplotaronFueraCancha", config: FutbolistasExplotaronFueraCanchaConfig as unknown as ViralConfig},
   {id: "InfidelidadesExplotaronRedes", config: InfidelidadesExplotaronRedesConfig as unknown as ViralConfig},
@@ -40,5 +43,6 @@ export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "Quitamaridos3000", config: Quitamaridos3000Config as unknown as ViralConfig},
   {id: "ReguetonerosEnGuerra", config: ReguetonerosEnGuerraConfig as unknown as ViralConfig},
   {id: "RomancesQueExplotaron", config: RomancesQueExplotaronConfig as unknown as ViralConfig},
+  {id: "StreamersLiaronGrande", config: StreamersLiaronGrandeConfig as unknown as ViralConfig},
   {id: "VestidosRompieronInternet", config: VestidosRompieronInternetConfig as unknown as ViralConfig},
 ];
