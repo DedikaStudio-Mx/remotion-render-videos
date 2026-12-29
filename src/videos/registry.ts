@@ -8,7 +8,9 @@ import ConciertosTerminaronEnCaosConfig from "./conciertos-terminaron-en-caos.js
 import CorridosTumbadosPolemicaConfig from "./corridos-tumbados-polemica.json";
 import DivorciosQueExplotaronConfig from "./divorcios-que-explotaron.json";
 import ErroresCasiCuestanCarreraConfig from "./errores-casi-cuestan-carrera.json";
+import FamososBorraronTatuajesConfig from "./famosos-borraron-tatuajes.json";
 import FamososContraSusFansConfig from "./famosos-contra-sus-fans.json";
+import FamososExplotaronGrammyConfig from "./famosos-explotaron-grammy.json";
 import FamososExplotaronPaparazziConfig from "./famosos-explotaron-paparazzi.json";
 import FamososTerminaronDetenidosConfig from "./famosos-terminaron-detenidos.json";
 import FutbolistasExplotaronFueraCanchaConfig from "./futbolistas-explotaron-fuera-cancha.json";
@@ -31,7 +33,9 @@ export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "CorridosTumbadosPolemica", config: CorridosTumbadosPolemicaConfig as unknown as ViralConfig},
   {id: "DivorciosQueExplotaron", config: DivorciosQueExplotaronConfig as unknown as ViralConfig},
   {id: "ErroresCasiCuestanCarrera", config: ErroresCasiCuestanCarreraConfig as unknown as ViralConfig},
+  {id: "FamososBorraronTatuajes", config: FamososBorraronTatuajesConfig as unknown as ViralConfig},
   {id: "FamososContraSusFans", config: FamososContraSusFansConfig as unknown as ViralConfig},
+  {id: "FamososExplotaronGrammy", config: FamososExplotaronGrammyConfig as unknown as ViralConfig},
   {id: "FamososExplotaronPaparazzi", config: FamososExplotaronPaparazziConfig as unknown as ViralConfig},
   {id: "FamososTerminaronDetenidos", config: FamososTerminaronDetenidosConfig as unknown as ViralConfig},
   {id: "FutbolistasExplotaronFueraCancha", config: FutbolistasExplotaronFueraCanchaConfig as unknown as ViralConfig},
