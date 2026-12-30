@@ -16,7 +16,9 @@ import FamososTerminaronDetenidosConfig from "./famosos-terminaron-detenidos.jso
 import FutbolistasExplotaronFueraCanchaConfig from "./futbolistas-explotaron-fuera-cancha.json";
 import InfidelidadesExplotaronRedesConfig from "./infidelidades-explotaron-redes.json";
 import InfluencersExplotaronRedesConfig from "./influencers-explotaron-redes.json";
+import LesLanzaronDeTodoConciertoConfig from "./les-lanzaron-de-todo-concierto.json";
 import NavidadesQueExplotaronConfig from "./navidades-que-explotaron.json";
+import OdianSuCancionMasFamosaConfig from "./odian-su-cancion-mas-famosa.json";
 import PeleasFamososParte2Config from "./peleas-famosos-parte-2.json";
 import PlagioOCoincidenciaConfig from "./plagio-o-coincidencia.json";
 import Quitamaridos3000Config from "./quitamaridos-3000.json";
@@ -41,7 +43,9 @@ export const VIDEOS: {id: string; config: ViralConfig}[] = [
   {id: "FutbolistasExplotaronFueraCancha", config: FutbolistasExplotaronFueraCanchaConfig as unknown as ViralConfig},
   {id: "InfidelidadesExplotaronRedes", config: InfidelidadesExplotaronRedesConfig as unknown as ViralConfig},
   {id: "InfluencersExplotaronRedes", config: InfluencersExplotaronRedesConfig as unknown as ViralConfig},
+  {id: "LesLanzaronDeTodoConcierto", config: LesLanzaronDeTodoConciertoConfig as unknown as ViralConfig},
   {id: "NavidadesQueExplotaron", config: NavidadesQueExplotaronConfig as unknown as ViralConfig},
+  {id: "OdianSuCancionMasFamosa", config: OdianSuCancionMasFamosaConfig as unknown as ViralConfig},
   {id: "PeleasFamososParte2", config: PeleasFamososParte2Config as unknown as ViralConfig},
   {id: "PlagioOCoincidencia", config: PlagioOCoincidenciaConfig as unknown as ViralConfig},
   {id: "Quitamaridos3000", config: Quitamaridos3000Config as unknown as ViralConfig},
