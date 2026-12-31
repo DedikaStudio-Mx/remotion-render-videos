@@ -37,6 +37,8 @@ on:
           - FamososBorraronTatuajes
           - LesLanzaronDeTodoConcierto
           - OdianSuCancionMasFamosa
+          - AnoNuevoExplotoEnDirecto
+          - PlaybackDescubiertoEnDirecto
       scale:
         description: "Escala (4/3 completo = 1440x2560, 2K nativo)"
         required: true
